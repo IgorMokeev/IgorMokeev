@@ -19,11 +19,11 @@
 
 | Направление | Технологии |
 |---|---|
-| **Microsoft** | Windows Server 2003–2022, AD, IIS, Exchange |
-| **Linux** | Astra Linux, Debian, CentOS, FreeIPA, Apache, Postfix, Bash, Python, Zabbix |
+| **Microsoft** | Windows Server 2003–2025, AD, IIS, Exchange |
+| **Linux** | Astra Linux, Debian, CentOS, FreeIPA, Apache, Postfix, Zabbix, Bash |
 | **Базы данных** | MS SQL, MS SQL Server Reporting Services, PostgreSQL |
 | **Виртуализация** | Hyper-V, ESX, vSphere, KVM, Proxmox |
-| **DevOps** | Docker, Kubernetes, Terraform, Ansible, Git |
+| **DevOps** | Docker, Kubernetes, Terraform, Ansible, Python, Git |
 | **Безопасность** | CyberArk, Indeed OTP, ArcSight SIEM, DDAn, DLP Infowatch, Keycloak |
 | **ITSM** | HP OpenView Service Desk, HP SM, Jira, Confluence |
 | **Сети и прочее** | TCP/IP, DNS, DHCP, VPN, BGP, PXE, OpnSense |
